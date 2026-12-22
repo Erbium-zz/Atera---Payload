@@ -4,11 +4,11 @@
   "shipTo" : { "name" : "Granny Smith",
                "address" : "123 Apple Street",
                "city" : "Green",
-               "state" : "NY",
-               "zip"   : "12345" },
+               "state" : "CA",
+               "zip"   : "92345" },
   "billTo" : { "name" : "Granny Smith",
                "address" : "123 Apple Street",
                "city" : "Green",
-               "state" : "NY",
-               "zip"   : "12345" }
+               "state" : "CA",
+               "zip"   : "92345" }
 }
