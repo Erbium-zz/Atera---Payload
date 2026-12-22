@@ -3,12 +3,12 @@
   "price"  : 2003.95,
   "shipTo" : { "name" : "Granny Smith",
                "address" : "123 Apple Street",
-               "city" : "Pretendville",
+               "city" : "Green",
                "state" : "NY",
                "zip"   : "12345" },
   "billTo" : { "name" : "Granny Smith",
                "address" : "123 Apple Street",
-               "city" : "Pretendville",
+               "city" : "Green",
                "state" : "NY",
                "zip"   : "12345" }
 }
