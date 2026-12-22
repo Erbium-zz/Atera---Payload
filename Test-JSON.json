@@ -1,6 +1,6 @@
-{ "name"   : "John Smith",
+{ "name"   : "Sam Smith",
   "sku"    : "20223",
-  "price"  : 23.95,
+  "price"  : 203.95,
   "shipTo" : { "name" : "Jane Smith",
                "address" : "123 Maple Street",
                "city" : "Pretendville",
